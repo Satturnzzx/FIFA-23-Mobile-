@@ -1,7 +1,7 @@
 # ⚽ FIFA 23 Mobile — Servidores Externos
 
 > Una experiencia comunitaria independiente de FIFA 23 Mobile
-
+>PUEDE SER LENTO.SE PACIENTE ES UNA BETA PUBLICA 
 ---
 
 ## 📌 ¿Qué es esto?
