@@ -1,0 +1,52 @@
+AVISO DE DERECHOS Y LICENCIA DE USO COMUNITARIO
+
+Proyecto: FIFA 23 Mobile - Servidores Externos
+Última actualización: Diciembre 2026
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔹 RECONOCIMIENTO DE DERECHOS DE TERCEROS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+FIFA 23, FIFA 23 Mobile y todos sus contenidos, marcas, imágenes,
+nombres y recursos originales son propiedad exclusiva de
+Electronic Arts Inc. (en adelante, EA).
+Este proyecto NO está afiliado, respaldado ni aprobado por EA.
+No se distribuye el código fuente ni los archivos originales del juego.
+Solo se proporciona una infraestructura de conexión independiente.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+🔹 TÉRMINOS DE USO DE ESTE PROYECTO
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. FIN DEL PROYECTO
+Este es un proyecto comunitario, sin fines de lucro y con fines
+exclusivamente de entretenimiento y aprendizaje.
+No se cobra por el acceso, ni se comercializa el contenido original.
+
+2. USO PERMITIDO
+- Los usuarios pueden conectarse, jugar y compartir su experiencia
+  dentro de este entorno comunitario.
+- Se permite difundir información sobre el proyecto siempre que
+  se mantenga veraz y respete estos términos.
+
+3. USO PROHIBIDO
+❌ Queda prohibido modificar, desensamblar o extraer archivos
+   del juego original.
+❌ Queda prohibido usar este proyecto con fines comerciales,
+   vender acceso, servicios o contenidos.
+❌ Queda prohibido suplantar al juego oficial o a EA.
+❌ Queda prohibido distribuir o compartir archivos del juego original.
+
+4. RESPONSABILIDAD
+El proyecto se ofrece "tal cual", sin garantías de disponibilidad
+permanente, ausencia de errores o seguridad total.
+Los administradores no se hacen responsables por el uso indebido
+que terceros puedan hacer de este servicio.
+
+5. RESPETO A EA
+Si en algún momento EA solicitara formalmente el cese de este
+proyecto, se acatará de inmediato, ya que respetamos sus derechos.
+Este proyecto es solo una alternativa comunitaria mientras sea posible.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Al usar este servicio, aceptas estos términos.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
